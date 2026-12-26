@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Neon QR Generator | Shivam.dev</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- QR Code Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="logo">SHIVAM<span>.DEV</span></div>
+      <div class="badge">QR GENERATOR v1.0</div>
+    </header>
+
+    <main class="card">
+
+      <div class="icon">▦</div>
+
+      <h1>QR Code <span>Generator</span></h1>
+
+      <p class="subtitle">
+        Convert your text or URL into a QR code instantly.
+      </p>
+
+      <label for="qrInput">ENTER YOUR TEXT OR URL</label>
+
+      <textarea
+        id="qrInput"
+        placeholder="https://example.com"
+      ></textarea>
+
+      <div class="buttons">
+        <button id="generateBtn">Generate QR ↗</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+
+      <div class="result" id="result">
+        <p class="result-title">YOUR QR CODE</p>
+
+        <div id="qrcode"></div>
+
+        <button id="downloadBtn" class="download">
+          Download PNG ↓
+        </button>
+      </div>
+
+      <p id="message"></p>
+
+    </main>
+
+    <footer>
+      BUILT WITH HTML • CSS • JAVASCRIPT
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
